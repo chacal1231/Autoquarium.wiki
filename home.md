@@ -21,5 +21,5 @@ La página web fue desarrollada en PHP (bootstrap), esta utiliza como gestor de 
 
 ![](http://i.imgur.com/5qLl4h2.png)
 
-**### Página web en funcionamiento**
+### ** Página web en funcionamiento**
 ![](http://i.imgur.com/WuxZhMz.png)
