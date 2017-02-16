@@ -3,8 +3,11 @@ El módulo de comunicaciones tiene como objetivo implementar un sistema de comun
 
 ### **Equipo de desarrollo**
 El equipo de desarrollo del módulo de comunicaciones está conformado por las siguientes personas.
+
 Jesus David Macmahon Vergara (jedmacmahonve@unal.edu.co) -> PHP, LM32 y diseño 3D
+
 Anderson Danilo Guerrero Calpa (adguerreroc@unal.edu.co) -> LM32 y Verilog
+
 Oscar Leonel Sanchez Conde (olsanchezco@unal.edu.co) -> LM32 y Verilog
 
 # **Funcionamiento**
