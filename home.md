@@ -15,3 +15,6 @@ Oscar Leonel Sanchez Conde (olsanchezco@unal.edu.co) -> LM32 y Verilog
 Este módulo se encarga de realizar la comunicación entre la página web y los diferentes periféricos que controlan las variables de estado en la pecera. Estos periféricos entregan la información al módulo de comunicación y este se encarga de enviarlos utilizando Wi-Fi al hosting.
 
 ![](http://i.imgur.com/2V4VePi.png)
+
+# **Página web**
+La página web fue desarrollada en PHP (bootstrap), esta utiliza como gestor de base de datos MySql con el fin de almacenar y mostrar los datos. La comunicación del módulo Wi-Fi (ESP8266) y la página web está basada en sockets.
