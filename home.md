@@ -20,3 +20,6 @@ Este módulo se encarga de realizar la comunicación entre la página web y los 
 La página web fue desarrollada en PHP (bootstrap), esta utiliza como gestor de base de datos MySql con el fin de almacenar y mostrar los datos. La comunicación del módulo Wi-Fi (ESP8266) y la página web está basada en sockets.
 
 ![](http://i.imgur.com/5qLl4h2.png)
+
+Página web en funcionamiento
+![](http://i.imgur.com/WuxZhMz.png)
