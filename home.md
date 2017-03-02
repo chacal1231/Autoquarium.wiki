@@ -24,5 +24,8 @@ La página web fue desarrollada en PHP (bootstrap), esta utiliza como gestor de 
 ### **Página web en funcionamiento**
 ![](http://i.imgur.com/WuxZhMz.png)
 
-### **I/O Comunicaciones**
+### **Input/Output**
 ![](http://i.imgur.com/z1U0IKc.png)
+
+### **Diagrama de flujo**
+![](http://i.imgur.com/ZwaSsgt.png)
