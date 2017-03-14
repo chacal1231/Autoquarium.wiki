@@ -12,3 +12,5 @@ Pensando en los dos extremos tanto personas fanáticas de los acuarios y la exub
 
 Esta pecera cuenta con un sistema de comunicación inalambrica, el cual desde su dispositivo móvil; Android, IOS, tiene la posibilidad de acceder. Simplemente ingresando por medio de una aplicación. Se informara el estado de su pecera y de manera fácil y didáctica. Ademas si la persona no posee acceso a internet se le ofrece la posibilidad de tener una conexión vía mensaje de texto para situaciones en lo cual el ambiente que se encuentra su mascota se vea afectado dramáticamente y tenga la posibilidad de buscar las alternativas necesarias de auxiliar sus necesidades.
 
+
+![](https://github.com/chacal1231/Autoquarium/blob/master/img1.png)
