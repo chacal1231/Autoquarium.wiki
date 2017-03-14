@@ -14,3 +14,7 @@ Esta pecera cuenta con un sistema de comunicación inalambrica, el cual desde su
 
 
 ![](https://github.com/chacal1231/Autoquarium/blob/master/img1.png)
+
+
+
+![](https://github.com/chacal1231/Autoquarium/blob/master/img2.png)
