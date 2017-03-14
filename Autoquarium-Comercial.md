@@ -1,3 +1,4 @@
+![](https://github.com/chacal1231/Autoquarium/blob/master/acuario1.jpg?raw=true)
 La pecera automatizada, se busco para medir el poco acceso al cuidado de sus mascotas (especialmente peces), por cuestiones como:
 
 
