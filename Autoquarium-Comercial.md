@@ -20,7 +20,7 @@ Esta pecera cuenta con un sistema de comunicación inalambrica, el cual desde su
 ![](https://github.com/chacal1231/Autoquarium/blob/master/img2.png)
 
 
-Podemos garantizar que el bienestar de su pecera esta a la facilidad de sus manos, con simplemente acceder desde cualquier dispositivo de telecomunicaciones electronico y sobretodo ofrecer la mejor comodidad para ese individuo que quiere ser parte de circulo familiar, que como cualquier integrante espera recibir el mayor afecto, evidenciando unas condiciones ambientales y alimentarias en cualquier momento que él lo requiera.
+Podemos garantizar que el bienestar de su pecera esta a la facilidad de sus manos, con simplemente acceder desde cualquier dispositivo de telecomunicaciones electronico y sobretodo ofrecer la mejor comodidad para ese individuo que quiere ser parte de circulo familiar, que como cualquier integrante espera recibir el mayor afecto, evidenciando unas excelentes condiciones ambientales y alimentarias en cualquier momento que él lo requiera.
 
 
 **Referencias**Imagnes: Creative commons, wikiHow
