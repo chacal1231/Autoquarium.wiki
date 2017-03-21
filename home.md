@@ -61,7 +61,7 @@ La página web fue desarrollada en PHP (bootstrap), esta utiliza como gestor de 
 ![](http://i.imgur.com/c83Vs6A.png)
 
 ### **Caja negra** 
-![](http://i.imgur.com/c83Vs6A.png)
+![](http://i.imgur.com/PGXgWwq.png)
 
 ### **Input/Output**
 ![](http://i.imgur.com/z1U0IKc.png)
