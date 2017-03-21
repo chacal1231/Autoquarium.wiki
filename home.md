@@ -57,10 +57,16 @@ La página web fue desarrollada en PHP (bootstrap), esta utiliza como gestor de 
 ### **Página web en funcionamiento**
 ![](http://i.imgur.com/WuxZhMz.png)
 
+### **Arquitectura del sistema** 
+![](http://i.imgur.com/c83Vs6A.png)
+
+### **Caja negra** 
+![](http://i.imgur.com/c83Vs6A.png)
+
 ### **Input/Output**
 ![](http://i.imgur.com/z1U0IKc.png)
 
-### **Módulo de comunicaciones**
+### **Input/Output (Detallado)**
 ![](http://i.imgur.com/sfr94Ch.png)
 ### **Diagrama de flujo**
 ![](http://i.imgur.com/ZwaSsgt.png)
