@@ -58,15 +58,25 @@ La página web fue desarrollada en PHP (bootstrap), esta utiliza como gestor de 
 ![](http://i.imgur.com/WuxZhMz.png)
 
 ### **Arquitectura del sistema** 
+Aquí se muestra como está conformada la arquitectura del procesador y sus respectivos periféricos.
 ![](http://i.imgur.com/c83Vs6A.png)
 
+### **Mapa de memoria**
+Mapa de memoria que será implementado en el puente Whisbone.
+![](http://i.imgur.com/qYuGc0y.png)
+
 ### **Caja negra** 
+Diagrama de como es el módulo de comunicaciones por dentro.
 ![](http://i.imgur.com/PGXgWwq.png)
 
 ### **Input/Output**
+Entradas y salidas del módulo de comunicaciones.
 ![](http://i.imgur.com/z1U0IKc.png)
 
 ### **Input/Output (Detallado)**
+Entradas y salidas más especificas de todas las variables y tamaño de los registros a manejar.
 ![](http://i.imgur.com/sfr94Ch.png)
+
 ### **Diagrama de flujo**
+Diagrama de flujo del funcionamiento del módulo de comunicaciones.
 ![](http://i.imgur.com/ZwaSsgt.png)
