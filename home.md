@@ -1,7 +1,7 @@
 
 #  **AutoQuarium** 
 
-![] (http://oi65.tinypic.com/snexop.jpg)
+![](http://oi65.tinypic.com/snexop.jpg)
 
 Es una pecera automatizada que permite al usuario mantener el control y monitoréo de su pececillo mientras está fuera de casa.
 Esta pecera se conecta a la red inalambrica de su hogar y mantiene al usuario informado de cualquier novedad que se presente en el acuario. Desde cualquier lugar con una conexión a internet, el usuario puede ingresar a una plataforma y consultar en tiempo real el estado de la pecera, tales como, temperatura en el agua, nivel de oxígeno, ph y fotos del pez.
