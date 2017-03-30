@@ -79,3 +79,6 @@ Entradas y salidas más especificas de todas las variables y tamaño de los regi
 ### **Diagrama de flujo**
 Diagrama de flujo del funcionamiento del módulo de comunicaciones.
 ![](http://i.imgur.com/ZwaSsgt.png)
+
+### **Diagrama de conexión del bus Wishbone **
+![](http://i.imgur.com/j8hFPn1.png)
