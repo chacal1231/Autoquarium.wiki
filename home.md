@@ -64,6 +64,12 @@ En este módulo usted podrá controlar la pecera, podrá activar y desactivar el
 Aquí se muestra como está conformada la arquitectura del procesador y sus respectivos periféricos.
 ![](http://i.imgur.com/QmyW6Yg.png)
 
+### **UART**
+
+### **Diagrama del Wishbone UART**
+
+### **Maquina de estado de la UART**
+
 ### **Mapa de memoria**
 Mapa de memoria que será implementado en el puente Whisbone.
 ![](http://i.imgur.com/qYuGc0y.png)
@@ -83,9 +89,6 @@ Entradas y salidas más especificas de todas las variables y tamaño de los regi
 ### **Diagrama de flujo**
 Diagrama de flujo del funcionamiento del módulo de comunicaciones.
 ![](http://i.imgur.com/ZwaSsgt.png)
-
-### **Diagrama de conexión del bus Wishbone **
-![](http://i.imgur.com/Z9gGUhM.png)
 
 ### **Diagrama de flujo WIFI **
 Este diagrama muestra el funcionamiento del módulo WIFI, estados de conexión y modos de uso.
