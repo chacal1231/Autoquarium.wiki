@@ -82,3 +82,6 @@ Diagrama de flujo del funcionamiento del módulo de comunicaciones.
 
 ### **Diagrama de conexión del bus Wishbone **
 ![](http://i.imgur.com/Z9gGUhM.png)
+
+### **Diagrama de flujo WIFI **
+![Diagrama de Flujo WIFI](https://fotos.subefotos.com/1c2b024d24c1d4bef8966af0d0ff2fe8o.jpg)
