@@ -56,6 +56,9 @@ La página web fue desarrollada en PHP (bootstrap), esta utiliza como gestor de 
 ### **Página web en funcionamiento**
 ![](http://i.imgur.com/WuxZhMz.png)
 
+### **Módulos para enviar comandos a la pecera**
+![](http://i.imgur.com/zAFbFSo.png)
+
 ### **Arquitectura del sistema** 
 Aquí se muestra como está conformada la arquitectura del procesador y sus respectivos periféricos.
 ![](http://i.imgur.com/c83Vs6A.png)
@@ -84,4 +87,5 @@ Diagrama de flujo del funcionamiento del módulo de comunicaciones.
 ![](http://i.imgur.com/Z9gGUhM.png)
 
 ### **Diagrama de flujo WIFI **
+Este diagrama muestra el funcionamiento del módulo WIFI, estados de conexión y modos de uso.
 ![Diagrama de Flujo WIFI](https://fotos.subefotos.com/1c2b024d24c1d4bef8966af0d0ff2fe8o.jpg)
