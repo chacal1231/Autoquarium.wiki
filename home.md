@@ -70,7 +70,7 @@ Mapa de memoria que será implementado en el puente Whisbone.
 
 ### **Caja negra** 
 Diagrama de como es el módulo de comunicaciones por dentro.
-![](http://i.imgur.com/PGXgWwq.png)
+![](http://i.imgur.com/lIOqDbJ.png)
 
 ### **Input/Output**
 Entradas y salidas del módulo de comunicaciones.
