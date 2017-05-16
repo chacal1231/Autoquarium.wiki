@@ -66,6 +66,12 @@ Aquí se muestra como está conformada la arquitectura del procesador y sus resp
 
 ### **UART**
 
+UART, acrónimo de Universal Asynchronous Receiver-Transmitter.  Es un chip cuya misión principal es convertir los datos recibidos del bus del PC en formato paralelo, a un formato serie que será utilizado en la transmisión hacia el exterior.  También realiza el proceso contrario: transformar los datos serie recibidos del exterior en un formato paralelo entendible por el bus.
+
+La UART es un dispositivo programable en el que pueden establecerse las condiciones que se utilizarán para la transmisión (velocidad, paridad, longitud y bits de parada).  En los primeros PCs, eran circuitos integrados 8250 de National Semiconductor (un chip de 40 patillas DIP -Dual-In-Line-), pero se han ido utilizando otros a lo largo de la evolución del PC.
+
+![Funcionamiento UART](https://electricimp.com/docs/attachments/images/uart/uart3.png)
+
 ### **Diagrama del Wishbone UART**
 
 ### **Maquina de estado de la UART**
