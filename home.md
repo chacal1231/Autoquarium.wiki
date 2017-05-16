@@ -62,7 +62,7 @@ En este módulo usted podrá controlar la pecera, podrá activar y desactivar el
 
 ### **Arquitectura del sistema** 
 Aquí se muestra como está conformada la arquitectura del procesador y sus respectivos periféricos.
-![](http://i.imgur.com/c83Vs6A.png)
+![](http://i.imgur.com/QmyW6Yg.png)
 
 ### **Mapa de memoria**
 Mapa de memoria que será implementado en el puente Whisbone.
