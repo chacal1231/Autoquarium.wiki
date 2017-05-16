@@ -54,9 +54,10 @@ La página web fue desarrollada en PHP (bootstrap), esta utiliza como gestor de 
 ![](http://i.imgur.com/5qLl4h2.png)
 
 ### **Página web en funcionamiento**
-![](http://i.imgur.com/WuxZhMz.png)
+![](http://i.imgur.com/eG8wxRC.png)
 
 ### **Módulos para enviar comandos a la pecera**
+En este módulo usted podrá controlar la pecera, podrá activar y desactivar el filtro, alimentar los peces y tomar una fotografía.
 ![](http://i.imgur.com/zAFbFSo.png)
 
 ### **Arquitectura del sistema** 
