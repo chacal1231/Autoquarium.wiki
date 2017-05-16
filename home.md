@@ -70,7 +70,8 @@ UART, acrónimo de Universal Asynchronous Receiver-Transmitter.  Es un chip cuya
 
 La UART es un dispositivo programable en el que pueden establecerse las condiciones que se utilizarán para la transmisión (velocidad, paridad, longitud y bits de parada).  En los primeros PCs, eran circuitos integrados 8250 de National Semiconductor (un chip de 40 patillas DIP -Dual-In-Line-), pero se han ido utilizando otros a lo largo de la evolución del PC.
 
-![Funcionamiento UART](https://electricimp.com/docs/attachments/images/uart/uart3.png)
+![](https://electricimp.com/docs/attachments/images/uart/uart3.png)
+Funcionamiento de la UART
 
 ### **Diagrama del Wishbone UART**
 
