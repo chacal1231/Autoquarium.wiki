@@ -97,7 +97,6 @@ Entradas y salidas más especificas de todas las variables y tamaño de los regi
 Diagrama de flujo del funcionamiento del módulo de comunicaciones.
 ![](http://i.imgur.com/ZwaSsgt.png)
 
-### **Diagrama de flujo WIFI **
+### **Diagrama de flujo WIFI**
 Este diagrama muestra el funcionamiento del módulo WIFI, estados de conexión y modos de uso.
-![Wifi_Diagrama](https://thumbs.subefotos.com/3a464d9e940320bf00f5fbb02f05b1a4o.jpg
-)
+![](https://thumbs.subefotos.com/3a464d9e940320bf00f5fbb02f05b1a4o.jpg)
