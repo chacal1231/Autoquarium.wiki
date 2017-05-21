@@ -79,7 +79,7 @@ Funcionamiento de la UART
 
 ### **Mapa de memoria**
 Mapa de memoria que será implementado en el puente Whisbone.
-![](http://i.imgur.com/qYuGc0y.png)
+![](http://i.imgur.com/5vj483j.png)
 
 ### **Caja negra** 
 Diagrama de como es el módulo de comunicaciones por dentro.
