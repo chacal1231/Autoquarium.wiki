@@ -99,5 +99,5 @@ Diagrama de flujo del funcionamiento del módulo de comunicaciones.
 
 ### **Diagrama de flujo WIFI **
 Este diagrama muestra el funcionamiento del módulo WIFI, estados de conexión y modos de uso.
-![Wifi_Diagrama](http://subefotos.com/ver/?3a464d9e940320bf00f5fbb02f05b1a4o.jpg
+![Wifi_Diagrama](https://thumbs.subefotos.com/3a464d9e940320bf00f5fbb02f05b1a4o.jpg
 )
