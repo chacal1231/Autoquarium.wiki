@@ -75,6 +75,7 @@ Funcionamiento de la UART
 
 ### **Diagrama del Wishbone UART**
 
+![](http://i.imgur.com/VEG3T5X.png)
 ### **Maquina de estado de la UART**
 
 ### **Mapa de memoria**
