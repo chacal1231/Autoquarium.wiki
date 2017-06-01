@@ -79,7 +79,7 @@ Funcionamiento de la UART
 ### **Maquina de estado de la UART**
 
 ### **Diagrama de flujo de la Uart_rx**
-![](https://drive.google.com/open?id=0B-GB77S950F8ZjFLN0VjMi1XOGs)
+![](https://github.com/chacal1231/Autoquarium/blob/master/df.png)
 
 
 ### **Mapa de memoria**
