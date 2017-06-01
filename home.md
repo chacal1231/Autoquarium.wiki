@@ -78,6 +78,10 @@ Funcionamiento de la UART
 ![](http://i.imgur.com/VEG3T5X.png)
 ### **Maquina de estado de la UART**
 
+### **Diagrama de flujo de la Uart_rx**
+![](https://drive.google.com/open?id=0B-GB77S950F8ZjFLN0VjMi1XOGs)
+
+
 ### **Mapa de memoria**
 Mapa de memoria que será implementado en el puente Whisbone.
 ![](http://i.imgur.com/5vj483j.png)
