@@ -82,7 +82,7 @@ Funcionamiento de la UART
 ![](https://github.com/chacal1231/Autoquarium/blob/master/df.png)
 
 ### **Diagrama de flujo de Uart_tx**
-
+![](https://github.com/chacal1231/Autoquarium/blob/master/df2.png)
 
 ### **Mapa de memoria**
 Mapa de memoria que será implementado en el puente Whisbone.
