@@ -76,7 +76,6 @@ Funcionamiento de la UART
 ### **Diagrama del Wishbone UART**
 
 ![](http://i.imgur.com/VEG3T5X.png)
-### **Maquina de estado de la UART**
 
 ### **Diagrama de flujo de la Uart_rx**
 ![](https://github.com/chacal1231/Autoquarium/blob/master/df.png)
